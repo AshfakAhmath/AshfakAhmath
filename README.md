@@ -122,7 +122,7 @@ my technical and problem-solving skills.
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
 | **Todo Application** | Learning to build a full-stack task management application with RESTful APIs. | React, Spring Boot, PostgreSQL |
-| **Machine Automation** | Developing a control system for a polythene bag cutting and heat-sealing machine. | Arduino, C++, Embedded Systems |
+| **Industrial Machine Automation** | Developing an AI-assisted automation system for a polythene bag cutting and heat-sealing machine. | Arduino, C++, Embedded Systems |
 | **Frontend Projects** | Building responsive and interactive web applications through practical projects. | React, JavaScript, CSS |
 | **Computer Vision & Robotics** | Exploring intelligent systems and computer vision applications. | Raspberry Pi, Python, OpenCV, MediaPipe |
 
