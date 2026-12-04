@@ -51,26 +51,52 @@ my technical and problem-solving skills.
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,c&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,js,c,python&theme=dark" />
 </p>
+
+> Python — Basic knowledge, with experience in AI-assisted project development.
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 </p>
 
-### Backend & Database
+### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,maven&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" />
+</p>
+
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+### Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+</p>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+### API Testing & Documentation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" />
+</p>
+
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+
+### Build & Package Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=maven,npm&theme=dark" />
 </p>
 
 ### Embedded Systems & Robotics
@@ -79,10 +105,12 @@ my technical and problem-solving skills.
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,opencv&theme=dark" />
 </p>
 
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
+
 ### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
 </p>
 
 ---
@@ -126,10 +154,11 @@ my technical and problem-solving skills.
   <img width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AshfakAhmath&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
 </p>
 
-### Contribution Activity
+
+### 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AshfakAhmath&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph" />
+  <img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=AshfakAhmath&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true&radius=10" alt="GitHub Activity Graph" />
 </p>
 
 ---
