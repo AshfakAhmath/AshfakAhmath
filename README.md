@@ -151,7 +151,7 @@ my technical and problem-solving skills.
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=AshfakAhmath&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats" />
-  <img width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AshfakAhmath&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
+<img width="44%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AshfakAhmath&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
 </p>
 
 
